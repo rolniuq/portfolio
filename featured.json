@@ -1,14 +1,14 @@
 {
-  "name": "go-beats",
-  "url": "https://github.com/rolniuq/go-beats",
+  "name": "pdf-darker",
+  "url": "https://github.com/rolniuq/pdf-darker",
   "description": "",
-  "blurb": "A high-performance Go library for real-time audio analysis and beat detection, utilizing advanced signal processing techniques.",
+  "blurb": "A TypeScript utility that enhances document readability by programmatically darkening PDF text and adjusting contrast for better visual accessibility.",
   "tags": [
-    "Go",
-    "Audio Processing",
-    "DSP",
-    "Algorithms"
+    "TypeScript",
+    "PDF Processing",
+    "Accessibility",
+    "Automation"
   ],
   "selected_by": "gemini",
-  "updated_at": "2026-11-16T10:48:57.541Z"
+  "updated_at": "2026-11-23T11:57:45.848Z"
 }
