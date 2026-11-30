@@ -1,14 +1,14 @@
 {
-  "name": "pdf-darker",
-  "url": "https://github.com/rolniuq/pdf-darker",
+  "name": "CSDLPT",
+  "url": "https://github.com/rolniuq/CSDLPT",
   "description": "",
-  "blurb": "A TypeScript utility that enhances document readability by programmatically darkening PDF text and adjusting contrast for better visual accessibility.",
+  "blurb": "A distributed database management system implemented in C#, focusing on data synchronization and consistency across multiple server nodes to ensure high availability.",
   "tags": [
-    "TypeScript",
-    "PDF Processing",
-    "Accessibility",
-    "Automation"
+    "C#",
+    "Distributed-Systems",
+    "SQL-Server",
+    "Database-Design"
   ],
   "selected_by": "gemini",
-  "updated_at": "2026-11-23T11:57:45.848Z"
+  "updated_at": "2026-11-30T13:09:26.129Z"
 }
