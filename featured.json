@@ -2,13 +2,13 @@
   "name": "tttn-api",
   "url": "https://github.com/rolniuq/tttn-api",
   "description": "",
-  "blurb": "A robust TypeScript backend serving as the central API for a multi-platform ecosystem, managing complex data flows between administrative and client interfaces.",
+  "blurb": "A robust TypeScript-based backend service that serves as the central API for a full-stack management system, coordinating data between administrative and client-facing platforms.",
   "tags": [
     "TypeScript",
     "Node.js",
-    "REST-API",
+    "API Design",
     "Backend"
   ],
   "selected_by": "gemini",
-  "updated_at": "2026-12-07T12:53:57.109Z"
+  "updated_at": "2026-12-21T10:13:05.068Z"
 }
